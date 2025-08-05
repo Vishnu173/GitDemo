@@ -1,0 +1,204 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="4" total="14" passed="9" failed="1" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-06-18T16:12:55 IST" name="Loan Department" finished-at="2025-06-18T16:12:55 IST" duration-ms="32">
+    <groups>
+      <group name="Smoke">
+        <method signature="testing2.Demo2()[pri:0, instance:test.testing2@49139829]" name="Demo2" class="test.testing2"/>
+        <method signature="testing4.Webloginhomeloan()[pri:0, instance:test.testing4@9597028]" name="Webloginhomeloan" class="test.testing4"/>
+      </group> <!-- Smoke -->
+    </groups>
+    <test started-at="2025-06-18T16:12:55 IST" name="Car Loan" finished-at="2025-06-18T16:12:55 IST" duration-ms="29">
+      <class name="test.testNGbasics">
+        <test-method is-config="true" signature="AfSuite()[pri:0, instance:test.testNGbasics@1623b78d]" started-at="2025-06-18T16:12:55 IST" name="AfSuite" finished-at="2025-06-18T16:12:55 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- AfSuite -->
+      </class> <!-- test.testNGbasics -->
+      <class name="test.testing3">
+        <test-method is-config="true" signature="BfSuite()[pri:0, instance:test.testing3@702657cc]" started-at="2025-06-18T16:12:55 IST" name="BfSuite" finished-at="2025-06-18T16:12:55 IST" duration-ms="4" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- BfSuite -->
+        <test-method is-config="true" signature="beforeclass()[pri:0, instance:test.testing3@702657cc]" started-at="2025-06-18T16:12:55 IST" name="beforeclass" finished-at="2025-06-18T16:12:55 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeclass -->
+        <test-method signature="IossigninCarloan(java.lang.String)[pri:0, instance:test.testing3@702657cc]" started-at="2025-06-18T16:12:55 IST" name="IossigninCarloan" finished-at="2025-06-18T16:12:55 IST" duration-ms="7" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Carloan.com]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- IossigninCarloan -->
+        <test-method signature="Weblogincarloan(java.lang.String,java.lang.String)[pri:0, instance:test.testing3@702657cc]" started-at="2025-06-18T16:12:55 IST" name="Weblogincarloan" data-provider="GetData" finished-at="2025-06-18T16:12:55 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[firstset@gmail.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[12345]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Weblogincarloan -->
+        <test-method signature="Weblogincarloan(java.lang.String,java.lang.String)[pri:0, instance:test.testing3@702657cc]" started-at="2025-06-18T16:12:55 IST" name="Weblogincarloan" data-provider="GetData" finished-at="2025-06-18T16:12:55 IST" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[second@gmail.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[67890]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Weblogincarloan -->
+        <test-method signature="Weblogincarloan(java.lang.String,java.lang.String)[pri:0, instance:test.testing3@702657cc]" started-at="2025-06-18T16:12:55 IST" name="Weblogincarloan" data-provider="GetData" finished-at="2025-06-18T16:12:55 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[third@gmail.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[99999]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Weblogincarloan -->
+        <test-method signature="LoginAPIcarloan()[pri:0, instance:test.testing3@702657cc]" started-at="2025-06-18T16:12:55 IST" name="LoginAPIcarloan" finished-at="2025-06-18T16:12:55 IST" depends-on-methods="test.testing3.IossigninCarloan" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- LoginAPIcarloan -->
+        <test-method is-config="true" signature="afterclass()[pri:0, instance:test.testing3@702657cc]" started-at="2025-06-18T16:12:55 IST" name="afterclass" finished-at="2025-06-18T16:12:55 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterclass -->
+      </class> <!-- test.testing3 -->
+    </test> <!-- Car Loan -->
+    <test started-at="2025-06-18T16:12:55 IST" name="Personal Loan" finished-at="2025-06-18T16:12:55 IST" duration-ms="32">
+      <class name="test.testing4">
+        <test-method is-config="true" signature="bfeverymethod()[pri:0, instance:test.testing4@9597028]" started-at="2025-06-18T16:12:55 IST" name="bfeverymethod" finished-at="2025-06-18T16:12:55 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- bfeverymethod -->
+        <test-method signature="LoginAPIhomeloan(java.lang.String,java.lang.String)[pri:0, instance:test.testing4@9597028]" started-at="2025-06-18T16:12:55 IST" name="LoginAPIhomeloan" finished-at="2025-06-18T16:12:55 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Personalloan.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[123456]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- LoginAPIhomeloan -->
+        <test-method is-config="true" signature="afeverymethod()[pri:0, instance:test.testing4@9597028]" started-at="2025-06-18T16:12:55 IST" name="afeverymethod" finished-at="2025-06-18T16:12:55 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afeverymethod -->
+        <test-method signature="Mobileloginhomeloan()[pri:0, instance:test.testing4@9597028]" started-at="2025-06-18T16:12:55 IST" name="Mobileloginhomeloan" finished-at="2025-06-18T16:12:55 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Mobileloginhomeloan -->
+        <test-method is-config="true" signature="bfeverymethod()[pri:0, instance:test.testing4@9597028]" started-at="2025-06-18T16:12:55 IST" name="bfeverymethod" finished-at="2025-06-18T16:12:55 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- bfeverymethod -->
+        <test-method signature="Webloginhomeloan()[pri:0, instance:test.testing4@9597028]" started-at="2025-06-18T16:12:55 IST" name="Webloginhomeloan" finished-at="2025-06-18T16:12:55 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Webloginhomeloan -->
+        <test-method is-config="true" signature="bfeverymethod()[pri:0, instance:test.testing4@9597028]" started-at="2025-06-18T16:12:55 IST" name="bfeverymethod" finished-at="2025-06-18T16:12:55 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- bfeverymethod -->
+        <test-method is-config="true" signature="afeverymethod()[pri:0, instance:test.testing4@9597028]" started-at="2025-06-18T16:12:55 IST" name="afeverymethod" finished-at="2025-06-18T16:12:55 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afeverymethod -->
+        <test-method is-config="true" signature="afeverymethod()[pri:0, instance:test.testing4@9597028]" started-at="2025-06-18T16:12:55 IST" name="afeverymethod" finished-at="2025-06-18T16:12:55 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afeverymethod -->
+      </class> <!-- test.testing4 -->
+      <class name="test.testNGbasics">
+        <test-method signature="Demo()[pri:0, instance:test.testNGbasics@1623b78d]" started-at="2025-06-18T16:12:55 IST" name="Demo" finished-at="2025-06-18T16:12:55 IST" duration-ms="9" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[expected [true] but found [false]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: expected [true] but found [false]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1590)
+at org.testng.Assert.assertTrue(Assert.java:57)
+at org.testng.Assert.assertTrue(Assert.java:67)
+at test.testNGbasics.Demo(testNGbasics.java:14)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+at java.base/java.lang.Thread.run(Thread.java:1583)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Demo -->
+      </class> <!-- test.testNGbasics -->
+      <class name="test.testing2">
+        <test-method is-config="true" signature="prerequisite()[pri:0, instance:test.testing2@49139829]" started-at="2025-06-18T16:12:55 IST" name="prerequisite" finished-at="2025-06-18T16:12:55 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- prerequisite -->
+        <test-method signature="Demo2()[pri:0, instance:test.testing2@49139829]" started-at="2025-06-18T16:12:55 IST" name="Demo2" finished-at="2025-06-18T16:12:55 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Demo2 -->
+        <test-method is-config="true" signature="Final()[pri:0, instance:test.testing2@49139829]" started-at="2025-06-18T16:12:55 IST" name="Final" finished-at="2025-06-18T16:12:55 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Final -->
+      </class> <!-- test.testing2 -->
+    </test> <!-- Personal Loan -->
+  </suite> <!-- Loan Department -->
+</testng-results>
